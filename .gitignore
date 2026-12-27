@@ -13,3 +13,6 @@ __pycache__/
 uv.lock
 pr-reviewer/out/
 invoice-extractor/out/
+.env
+
+.env.local
